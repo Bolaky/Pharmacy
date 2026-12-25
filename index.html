@@ -565,17 +565,17 @@
       const rows = json.table.rows;
 
       allDrugs = rows.map(row => ({
-        activeName: getCellValue(row, 0),
-        concentration: getCellValue(row, 1),
-        form: getCellValue(row, 2),
-        tradeNames: getCellValue(row, 3),
-        availability: getCellValue(row, 4),
-        lastUpdate: getCellValue(row, 5),
-        altsTherapeutic: getCellValue(row, 6),
-        altsGeneral: getCellValue(row, 7),
-        tips: getCellValue(row, 8),
-        warnings: getCellValue(row, 9),
-        video: getCellValue(row, 10),
+        activeName: getCellValue(row, 1),
+concentration: getCellValue(row, 2),
+form: getCellValue(row, 3),
+tradeNames: getCellValue(row, 4),
+availability: getCellValue(row, 5),
+lastUpdate: '',
+altsTherapeutic: getCellValue(row, 6),
+altsGeneral: getCellValue(row, 7),
+tips: getCellValue(row, 8),
+warnings: getCellValue(row, 9),
+video: getCellValue(row, 10),
       })).filter(d => d.activeName);
 
       allDrugs.sort((a, b) => {
